@@ -11,11 +11,9 @@ thrargok@infosec-terminal:~$ whoami
 ```yaml
 Nome: Guilherme
 Alias: Thrargok
-Status: Pós-graduando em Defesa Cibernética, SOC e Resposta a Incidentes
 Local: /home/cyber/estudos
 
 Educação_e_Treinamento:
-- Pós-graduação em Defesa Cibernética, SOC e Resposta a Incidentes (Active)
 - 13ª Maratona CiberEducação Cisco Brasil (Active)
 - Fundamentos de Redes @ Cisco Networking Academy (Active)
 
@@ -53,7 +51,6 @@ thrargok@infosec-terminal:~$ cat /home/cyber/hobbies.txt
 
 ```bash
 thrargok@infosec-terminal:~$ netstat -an | grep ESTABLISHED
-tcp        0      0 127.0.0.1:443          SOC_DEFENSE_HUB:443    ESTABLISHED
 tcp        0      0 192.168.0.15:22        CISCO_MARATONA:22      ESTABLISHED
 tcp        0      0 10.0.0.5:8080          WARFRAME_SERVER:8080   ESTABLISHED
 ```
